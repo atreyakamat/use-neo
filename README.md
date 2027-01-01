@@ -2,15 +2,19 @@
 
 > A modern people onboarding, booking, and profiles platform.
 
+## Status
+
+The landing, onboarding, bookings and profiles screens are built. They use placeholder content for now: the database schema is ready, but the pages don't read from it yet, and there is no sign-in.
+
 ## Stack
 
 | Layer | Tech |
 |---|---|
-| Framework | Next.js 15 (App Router) |
+| Framework | Next.js 16 (App Router) |
 | Language | TypeScript |
 | Styling | Vanilla CSS (custom design system) |
 | Database | PostgreSQL + Prisma ORM |
-| Auth | NextAuth.js |
+| Auth | NextAuth.js (installed, not connected yet) |
 
 ## Getting Started
 
@@ -18,8 +22,8 @@
 # 1. Install dependencies
 npm install
 
-# 2. Copy env file and fill in your values
-cp .env.example .env.local
+# 2. Create .env with your PostgreSQL address
+#    DATABASE_URL="postgresql://user:password@localhost:5432/use_neo"
 
 # 3. Push schema to DB
 npx prisma db push
